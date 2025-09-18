@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kishan Patel - Profile</title>
+  <link rel="stylesheet" href="profile_page_style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Kishan Patel</h1>
+    <p>Aspiring Data Analyst</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <ul class="navbar">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="avatar.jpg" alt="Profile" width="150">
+    <p>Hello! I’m Kishan Patel, a Computer Science Engineer learning Data Analytics. 
+       I enjoy working with SQL, Python, Excel, and Tableau to turn data into insights.</p>
+  </section>
+
+  <!-- Skills Table -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <table>
+      <tr>
+        <th>Skill</th>
+        <th>Level</th>
+      </tr>
+      <tr>
+        <td>SQL</td>
+        <td>Intermediate</td>
+      </tr>
+      <tr>
+        <td>Python</td>
+        <td>Intermediate</td>
+      </tr>
+      <tr>
+        <td>Excel</td>
+        <td>Advanced</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="mailto:pkishan135@gmail.com" method="post" enctype="text/plain">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" cols="40" required></textarea><br><br>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kishan Patel</p>
+  </footer>
+
+</body>
+</html>
